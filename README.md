@@ -13,6 +13,7 @@ Reusable CI/CD, Docker, Codecov, Dependabot and Git hook configurations for the 
 | `components/husky/` | `pre-commit` and `post-commit` for the Node and Laravel stacks |
 | `components/changelog/` | `cliff.toml` and `changelog-post-commit.sh` (git-cliff) |
 | `components/dependabot/` | `dependabot.yml` with the portfolio update rules |
+| `components/github/` | `pull_request_template.md`, the portfolio PR title rule and description sections |
 | `components/codecov/` | `codecov.base.yml` (frontend and backend flags) |
 | `components/docker/` | `docker-compose.dev.yml`, `docker-compose.prod.yml`, `traefik-labels.yml` |
 | `stacks/` | one README per stack: which components to copy and which values to substitute |
