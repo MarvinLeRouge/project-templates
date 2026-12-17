@@ -21,6 +21,7 @@ Laravel at the repo root, Vue 3 in `resources/js/` (npm, same `package.json`). R
 | E2E | `components/github-actions/e2e.yml` |
 | Changelog | `components/github-actions/changelog.yml`, `components/changelog/` (`cliff.toml`, `changelog-post-commit.sh` into `scripts/`) |
 | Dependabot | `components/dependabot/dependabot.yml` |
+| PR template | `components/github/pull_request_template.md` into `.github/` |
 | Codecov | `components/codecov/codecov.base.yml` |
 | Docker | `components/docker/docker-compose.prod.yml`, `components/docker/docker-compose.dev.yml`, `components/docker/traefik-labels.yml` |
 
