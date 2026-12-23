@@ -13,6 +13,9 @@
 #
 # Every action is pinned by commit SHA in the workflows: Dependabot bumps the SHA and
 # its version comment together.
+#
+# Every entry waits 7 days (cooldown) before proposing a newly published version, against
+# malicious or unstable releases pulled in on day one; security updates are not delayed.
 
 version: 2
 updates:
@@ -24,6 +27,8 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
     groups:
       minor-and-patch:
         update-types: ["minor", "patch"]
@@ -34,6 +39,8 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
     ignore:
       # typescript-eslint does not support TypeScript 7 yet (peer typescript <6.1.0), remove when it does
       - dependency-name: "typescript"
@@ -54,6 +61,8 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
     groups:
       minor-and-patch:
         update-types: ["minor", "patch"]
@@ -64,6 +73,8 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
     ignore:
       # Runtime majors (node, python, php) follow CI and the docs, changed together on purpose
       - dependency-name: "node"
@@ -82,6 +93,8 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
     groups:
       # One weekly PR for every action bump, majors included
       actions:
